@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## 1.3.10 - 2026-12-19
+#### Bug Fixes
+- reload caddy on openrc hosts - (fabf7fd) - hermes-bot
+
+- - -
+
 ## 1.3.9 - 2026-12-19
 #### Bug Fixes
 - escalate privileges for systemd caddy handlers - (ad25501) - hermes-bot
