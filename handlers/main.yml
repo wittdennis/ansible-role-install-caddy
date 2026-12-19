@@ -39,6 +39,13 @@
     enabled: true
     daemon_reload: true
 
+- name: Reload caddy
+  when: ansible_facts['service_mgr'] == "openrc"
+  become: true
+  ansible.builtin.service:
+    name: caddy
+    state: reloaded
+
 - name: Restart caddy
   when: ansible_facts['service_mgr'] == "systemd"
   become: true

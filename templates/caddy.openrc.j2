@@ -8,8 +8,10 @@ description="Fast, multi-platform web server with automatic HTTPS"
 description_checkconfig="Check configuration"
 description_reload="Reload configuration without downtime"
 
+caddy_opts="--config /etc/caddy/Caddyfile"
+
 command=/usr/local/bin/caddy
-command_args="run --environ --config /etc/caddy/Caddyfile {{ install_caddy_additional_args }}"
+command_args="run --environ $caddy_opts {{ install_caddy_additional_args }}"
 command_user="{{ install_caddy_user }}:{{ __caddy_user.group }}"
 extra_commands="checkconfig"
 extra_started_commands="reload"
