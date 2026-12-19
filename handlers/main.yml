@@ -32,6 +32,7 @@
 
 - name: Reload caddy
   when: ansible_facts['service_mgr'] == "systemd"
+  become: true
   ansible.builtin.systemd_service:
     name: caddy
     state: reloaded
@@ -40,6 +41,7 @@
 
 - name: Restart caddy
   when: ansible_facts['service_mgr'] == "systemd"
+  become: true
   ansible.builtin.systemd_service:
     name: caddy
     state: restarted
